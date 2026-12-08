@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กาน | แฟ้มประวัติมิวแทนท์</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700;800&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#070b1a; --navy:#0d1b4c; --blue:#1f4fd8; --gold:#ffc800; --paper:#eef1fb; --muted:#9aa6cf;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:"Sarabun","Noto Sans Thai",sans-serif;line-height:1.7;font-size:1.05rem}
+h1,h2,h3{font-family:"Kanit","Noto Sans Thai",sans-serif;line-height:1.25}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:3rem 1.25rem;
+  background:radial-gradient(circle at 50% 38%,#17306e 0%,var(--navy) 35%,var(--ink) 72%);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,200,0,.05) 46px 48px);pointer-events:none}
+.emblem{width:min(62vw,320px);height:auto;filter:drop-shadow(0 0 28px rgba(255,200,0,.45));position:relative;animation:glow 3.2s ease-in-out infinite alternate}
+@keyframes glow{from{filter:drop-shadow(0 0 14px rgba(255,200,0,.25))}to{filter:drop-shadow(0 0 38px rgba(255,200,0,.65))}}
+.hero h1{font-size:clamp(2rem,6vw,3.6rem);font-weight:800;margin-top:1.6rem;position:relative}
+.hero .real{color:var(--muted);margin-top:.25rem;position:relative}
+.hero .role{display:inline-block;margin-top:1.1rem;padding:.35rem 1.2rem;background:var(--gold);color:var(--ink);
+  font-family:"Kanit",sans-serif;font-weight:700;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);position:relative}
+.nav{position:relative;display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;margin-top:2rem}
+.nav a{text-decoration:none;font-family:"Kanit",sans-serif;font-weight:500;padding:.5rem 1.4rem;border:2px solid var(--gold);color:var(--gold);transition:background .2s,color .2s}
+.nav a:hover{background:var(--gold);color:var(--ink)}
+
+/* SECTIONS */
+section{padding:5rem 1.25rem}
+.wrap{max-width:960px;margin:0 auto}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:800;margin-bottom:2rem;padding-left:1rem;border-left:8px solid var(--gold)}
+
+/* PROFILE FILE */
+.file{background:linear-gradient(160deg,var(--navy),#0a1233);border:2px solid var(--blue);padding:2rem;display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.file dt{color:var(--gold);font-family:"Kanit",sans-serif;font-weight:500;font-size:.95rem}
+.file dd{font-size:1.2rem;font-weight:600}
+
+/* WORKS */
+#works{background:#0a1030}
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--navy);border-top:6px solid var(--gold);padding:1.6rem;display:flex;flex-direction:column;gap:.8rem;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-6px);border-color:var(--blue)}
+.card h3{font-size:1.25rem;font-weight:700}
+.card p{color:#cdd5f3;flex:1}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tags span{font-size:.85rem;padding:.1rem .7rem;border:1px solid var(--blue);color:var(--muted)}
+
+footer{text-align:center;padding:2.5rem 1rem;color:var(--muted);border-top:2px solid var(--gold)}
+@media (prefers-reduced-motion:reduce){.emblem{animation:none}html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="emblem" viewBox="0 0 200 200" role="img" aria-label="สัญลักษณ์ X-Men">
+    <circle cx="100" cy="100" r="92" fill="#ffc800"/>
+    <circle cx="100" cy="100" r="92" fill="none" stroke="#070b1a" stroke-width="6"/>
+    <circle cx="100" cy="100" r="78" fill="none" stroke="#070b1a" stroke-width="3"/>
+    <path d="M38 40h38l24 38 24-38h38l-44 60 44 60h-38l-24-38-24 38H38l44-60z" fill="#070b1a"/>
+  </svg>
+  <h1>สวัสดี ผมชื่อกาน</h1>
+  <p class="real">ฉัตรทกาณ วิชัยขัตฆะ</p>
+  <span class="role">นักเรียนมิวแทนท์สายวิทยาการคอมพิวเตอร์</span>
+  <nav class="nav" aria-label="เมนูหลัก">
+    <a href="#about">แฟ้มประวัติ</a>
+    <a href="#works">ผลงาน</a>
+  </nav>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>แฟ้มประวัติ</h2>
+    <dl class="file">
+      <div><dt>ชื่อเล่น</dt><dd>กาน</dd></div>
+      <div><dt>ชื่อจริง</dt><dd>ฉัตรทกาณ วิชัยขัตฆะ</dd></div>
+      <div><dt>อายุ</dt><dd>21 ปี</dd></div>
+      <div><dt>คณะ</dt><dd>วิทยาศาสตร์และเทคโนโลยี</dd></div>
+      <div><dt>สาขา</dt><dd>วิทยาการคอมพิวเตอร์</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <h2>ผลงาน</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>CSR PACT TECH</h3>
+        <p>เว็บร้านขายคอมพิวเตอร์ระดับพรีเมียม ทำเป็นงานกลุ่ม พร้อมโมเดล 3 มิติแบบเส้นโครงลวดบนหน้าเว็บ</p>
+        <div class="tags"><span>PHP</span><span>MySQL</span><span>Three.js</span></div>
+      </article>
+      <article class="card">
+        <h3>จำแนกระดับการคั่วเมล็ดกาแฟ</h3>
+        <p>โครงงานวิชาคอมพิวเตอร์วิทัศน์ ใช้ภาพถ่ายแยกระดับการคั่วของเมล็ดกาแฟ</p>
+        <div class="tags"><span>Computer Vision</span><span>งานกลุ่ม</span></div>
+      </article>
+      <article class="card">
+        <h3>แอปเก็บข้อมูลนัดหมอ</h3>
+        <p>ไอเดียแอปบันทึกวันนัดหมอ รายการยา และแจ้งเตือนเมื่อถึงเวลากินยา</p>
+        <div class="tags"><span>ออกแบบแอป</span><span>UI ภาษาไทย</span></div>
+      </article>
+      <article class="card">
+        <h3>ประเมินต้นทุนคลาวด์</h3>
+        <p>เปรียบเทียบค่าใช้จ่ายเครื่องเสมือนระหว่าง AWS กับ Azure ในโซนสิงคโปร์</p>
+        <div class="tags"><span>AWS</span><span>Azure</span><span>Cloud</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer>© กาน · ฉัตรทกาณ วิชัยขัตฆะ</footer>
+</body>
+</html>
